@@ -10,6 +10,12 @@ whether shoppers from wealthier countries buy more, and which products get aband
 - World Bank WDI: `bigquery-public-data.world_bank_wdi`
 - Google obfuscated this data, so findings are realistic patterns, not real store results.
 
+## Links
+
+- Dashboard (Tableau Public): https://public.tableau.com/app/profile/sanjaykumar24/viz/BA777FinalProject-LostatCheckout/LostatCheckout
+- Website: https://ba777-team-dashboard.vercel.app/
+- Notebook: [B07_Lost_At_Checkout.ipynb](B07_Lost_At_Checkout.ipynb)
+
 ## GCP
 - Project ID: `ba-777-team7`
 
